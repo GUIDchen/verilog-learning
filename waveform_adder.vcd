@@ -1,0 +1,60 @@
+$date
+	Tue May 26 20:02:00 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_adder_8bit $end
+$var wire 8 ! sum [7:0] $end
+$var wire 1 " cout $end
+$var reg 8 # a [7:0] $end
+$var reg 8 $ b [7:0] $end
+$var reg 1 % cin $end
+$scope module uut $end
+$var wire 8 & a [7:0] $end
+$var wire 8 ' b [7:0] $end
+$var wire 1 % cin $end
+$var wire 8 ( sum [7:0] $end
+$var wire 1 " cout $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b11110 (
+b10100 '
+b1010 &
+0%
+b10100 $
+b1010 #
+0"
+b11110 !
+$end
+#10000
+1"
+b101100 !
+b101100 (
+b11001000 $
+b11001000 '
+b1100100 #
+b1100100 &
+#20000
+b0 !
+b0 (
+b1 $
+b1 '
+b11111111 #
+b11111111 &
+#30000
+b11111111 !
+b11111111 (
+1%
+b11111111 $
+b11111111 '
+#40000

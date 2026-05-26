@@ -1,0 +1,13 @@
+{
+    "files.associations": {
+        "*.v": "verilog",
+        "*.sv": "systemverilog"
+    },
+    "verilog.linting.linter": "iverilog",
+    "verilog.linting.iverilog.runAtFileLocation": false,
+    "verilog.linting.iverilog.arguments": "-g2012 -I${workspaceFolder}/src",
+    "editor.formatOnSave": true,
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "cSpell.enabled": false
+}

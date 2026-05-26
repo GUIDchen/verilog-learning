@@ -1,0 +1,46 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compile Verilog",
+            "type": "shell",
+            "command": "iverilog",
+            "args": [
+                "-g2012",
+                "-o",
+                "${workspaceFolder}/sim.out",
+                "${workspaceFolder}/src/*.v",
+                "${file}"
+            ],
+            "group": "build",
+            "problemMatcher": [],
+            "detail": "编译 src 目录所有文件 + 当前 testbench"
+        },
+        {
+            "label": "Run Simulation",
+            "type": "shell",
+            "command": "vvp",
+            "args": [
+                "${workspaceFolder}/sim.out"
+            ],
+            "group": "test",
+            "dependsOn": "Compile Verilog",
+            "detail": "运行仿真"
+        },
+        {
+            "label": "Compile & Run",
+            "type": "shell",
+            "command": "sh",
+            "args": [
+                "-c",
+                "iverilog -g2012 -o ${workspaceFolder}/sim.out ${workspaceFolder}/src/*.v ${file} && vvp ${workspaceFolder}/sim.out"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [],
+            "detail": "编译 src 目录所有文件 + 当前 testbench 并运行仿真"
+        }
+    ]
+}
